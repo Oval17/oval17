@@ -4,11 +4,11 @@
 
 ## About Me
 
-- 👾 **Building** @ [Oval Studio](https://www.ovalele.in/studio) `Dec 2026 → Present`
-- 🧉 **MTS 1**  @ [TELUS Digital AI](https://github.com/telusinternationalai) `Jul 2026 → Nov 2026`
-- 🪟 **GSoC '26** @ [Learning Unlimited](https://github.com/learning-unlimited) `May 2026 → Aug 2026`
-- 📡 **MTS Intern** @ [TELUS Digital AI](https://github.com/telusinternationalai) `Jul 2025 → Jun 2026`
-- ⚙️ **GSoC '24** @ [SugarLabs](https://github.com/sugarlabs) `May 2024 → Aug 2024`
+- <img src="./assets/icons/oval-studio.svg" width="15" height="15" align="absmiddle" alt="Oval Studio" /> **Building** @ [Oval Studio](https://www.ovalele.in/studio) `Dec 2026 → Present`
+- <img src="./assets/icons/mts.svg" width="15" height="15" align="absmiddle" alt="TELUS Digital AI" /> **MTS 1** @ [TELUS Digital AI](https://github.com/telusinternationalai) `Jul 2026 → Nov 2026`
+- <img src="./assets/icons/gsoc-26.svg" width="15" height="15" align="absmiddle" alt="GSoC 26" /> **GSoC '26** @ [Learning Unlimited](https://github.com/learning-unlimited) `May 2026 → Aug 2026`
+- <img src="./assets/icons/intern.svg" width="15" height="15" align="absmiddle" alt="TELUS Digital AI" /> **MTS Intern** @ [TELUS Digital AI](https://github.com/telusinternationalai) `Jul 2025 → Jun 2026`
+- <img src="./assets/icons/gsoc-24.svg" width="15" height="15" align="absmiddle" alt="GSoC 24" /> **GSoC '24** @ [SugarLabs](https://github.com/sugarlabs) `May 2024 → Aug 2024`
 
 ## Tech Stack
 
@@ -27,7 +27,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/oval-studio-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/oval-studio-light.svg" />
-      <img alt="Welcome to Oval Studio" src="./assets/oval-studio-dark.svg" width="100%" />
+      <img alt="Oval Studio" src="./assets/oval-studio-dark.svg" width="160" />
     </picture>
   </a>
 </p>
