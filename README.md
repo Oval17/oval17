@@ -20,6 +20,18 @@
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
 
+## Oval Studio
+
+<p align="center">
+  <a href="https://www.ovalele.in/studio">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/oval-studio-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/oval-studio-light.svg" />
+      <img alt="Welcome to Oval Studio" src="./assets/oval-studio-dark.svg" width="100%" />
+    </picture>
+  </a>
+</p>
+
 ## Projects
 
 - ☘️ [ThreeJS-Vault](https://github.com/Oval17/threejs-scenes-vault) — 100 Three.js scenes : particles, geometry, shaders, and 3D objects

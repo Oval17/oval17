@@ -1,0 +1,269 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 256" width="840" height="256" role="img" aria-label="Welcome to Oval Studio">
+  <title>Welcome to Oval Studio</title>
+  <defs>
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1" fill="#000000" fill-opacity="0.12" />
+    </pattern>
+
+    <radialGradient id="auraGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8863fb" stop-opacity="0.22" />
+      <stop offset="48%" stop-color="#9461f7" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#9461f7" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="scanGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00d4be" stop-opacity="0" />
+      <stop offset="25%" stop-color="#00d4be" stop-opacity="0.9" />
+      <stop offset="50%" stop-color="#9461f7" stop-opacity="1" />
+      <stop offset="75%" stop-color="#ff2d94" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#ff2d94" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="riftGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#00d4be" stop-opacity="0" />
+      <stop offset="30%" stop-color="#00d4be" stop-opacity="0.95" />
+      <stop offset="55%" stop-color="#9461f7" stop-opacity="1" />
+      <stop offset="80%" stop-color="#ff2d94" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#ff2d94" stop-opacity="0" />
+    </linearGradient>
+
+    <filter id="glowLeft" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="0" stdDeviation="4" flood-color="#8863fb" flood-opacity="0.28" />
+    </filter>
+
+    <filter id="glowRight" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="0" stdDeviation="6" flood-color="#8863fb" flood-opacity="0.42" />
+    </filter>
+
+    <filter id="glowTitle" x="-20%" y="-40%" width="140%" height="180%">
+      <feDropShadow dx="0" dy="0" stdDeviation="6" flood-color="#9461f7" flood-opacity="0.38" />
+    </filter>
+  </defs>
+
+  <style>
+    .mono {
+      font-family: 'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    /* ── Monolith 1 (Left, #dcd1fe): loads first (0% to 9%) ── */
+    @keyframes leftMain {
+      0%, 1.5% { opacity: 0; transform: translate(-24px, 12px) skewX(-16deg); }
+      3%       { opacity: 1; transform: translate(10px, -4px) skewX(12deg); }
+      4.5%     { opacity: 0.2; transform: translate(-12px, 3px) skewX(-8deg); }
+      6%       { opacity: 1; transform: translate(6px, -2px) skewX(5deg); }
+      7.5%     { opacity: 0.78; transform: translate(-3px, 1px) skewX(-2deg); }
+      9%, 57%  { opacity: 1; transform: none; }
+      58%      { opacity: 0.9; transform: translate(-3px, 0) skewX(-2deg); }
+      59%      { opacity: 1; transform: translate(3px, 0) skewX(2deg); }
+      60%, 92% { opacity: 1; transform: none; }
+      94%      { opacity: 0.4; transform: translate(-8px, 0) skewX(-6deg); }
+      96%, 100%{ opacity: 0; transform: none; }
+    }
+
+    @keyframes leftGhostCyan {
+      0%, 1.5% { opacity: 0; transform: translate(-20px, 0); }
+      3%       { opacity: 0.75; transform: translate(-14px, -4px) skewX(-10deg); }
+      5%       { opacity: 0.55; transform: translate(10px, 2px) skewX(8deg); }
+      7%       { opacity: 0.35; transform: translate(-7px, 0) skewX(-4deg); }
+      9.5%, 57%{ opacity: 0; transform: none; }
+      58%      { opacity: 0.6; transform: translate(-6px, 0) skewX(-2deg); }
+      59.5%    { opacity: 0; transform: none; }
+      93.5%    { opacity: 0.45; transform: translate(-10px, 0); }
+      96%, 100%{ opacity: 0; transform: none; }
+    }
+
+    @keyframes leftGhostMagenta {
+      0%, 1.5% { opacity: 0; transform: translate(20px, 0); }
+      3.5%     { opacity: 0.75; transform: translate(14px, 4px) skewX(10deg); }
+      5.5%     { opacity: 0.55; transform: translate(-10px, -2px) skewX(-7deg); }
+      7.5%     { opacity: 0.35; transform: translate(7px, 0) skewX(4deg); }
+      9.5%, 57%{ opacity: 0; transform: none; }
+      58.5%    { opacity: 0.6; transform: translate(6px, 0) skewX(2deg); }
+      59.5%    { opacity: 0; transform: none; }
+      94%      { opacity: 0.45; transform: translate(10px, 0); }
+      96%, 100%{ opacity: 0; transform: none; }
+    }
+
+    /* ── Monolith 2 (Right, #8863fb): loads second (10% to 19%) ── */
+    @keyframes rightMain {
+      0%, 10%  { opacity: 0; transform: translate(24px, -12px) skewX(16deg); }
+      11.5%    { opacity: 1; transform: translate(-10px, 4px) skewX(-12deg); }
+      13%      { opacity: 0.2; transform: translate(12px, -3px) skewX(8deg); }
+      14.5%    { opacity: 1; transform: translate(-6px, 2px) skewX(-5deg); }
+      16.5%    { opacity: 0.78; transform: translate(3px, -1px) skewX(2deg); }
+      18.5%, 57% { opacity: 1; transform: none; }
+      58%      { opacity: 0.9; transform: translate(3px, 0) skewX(2deg); }
+      59%      { opacity: 1; transform: translate(-3px, 0) skewX(-2deg); }
+      60%, 92% { opacity: 1; transform: none; }
+      94%      { opacity: 0.4; transform: translate(8px, 0) skewX(6deg); }
+      96%, 100%{ opacity: 0; transform: none; }
+    }
+
+    @keyframes rightGhostCyan {
+      0%, 10%  { opacity: 0; transform: translate(-20px, 0); }
+      11.5%    { opacity: 0.75; transform: translate(-14px, 3px) skewX(-10deg); }
+      13.5%    { opacity: 0.55; transform: translate(10px, -2px) skewX(8deg); }
+      16%      { opacity: 0.35; transform: translate(-7px, 0) skewX(-4deg); }
+      18.5%, 57% { opacity: 0; transform: none; }
+      58%      { opacity: 0.6; transform: translate(-6px, 0) skewX(-2deg); }
+      59.5%    { opacity: 0; transform: none; }
+      93.5%    { opacity: 0.45; transform: translate(-10px, 0); }
+      96%, 100%{ opacity: 0; transform: none; }
+    }
+
+    @keyframes rightGhostMagenta {
+      0%, 10%  { opacity: 0; transform: translate(20px, 0); }
+      12%      { opacity: 0.75; transform: translate(14px, -3px) skewX(10deg); }
+      14%      { opacity: 0.55; transform: translate(-10px, 2px) skewX(-7deg); }
+      16.5%    { opacity: 0.35; transform: translate(7px, 0) skewX(4deg); }
+      18.5%, 57% { opacity: 0; transform: none; }
+      58.5%    { opacity: 0.6; transform: translate(6px, 0) skewX(2deg); }
+      59.5%    { opacity: 0; transform: none; }
+      94%      { opacity: 0.45; transform: translate(10px, 0); }
+      96%, 100%{ opacity: 0; transform: none; }
+    }
+
+    @keyframes scanSweep {
+      0%, 1%   { opacity: 0; transform: translateY(20px); }
+      2.5%     { opacity: 0.9; }
+      8.5%     { opacity: 0.8; }
+      9.5%     { opacity: 0; transform: translateY(134px); }
+      10%      { opacity: 0; transform: translateY(20px); }
+      11.5%    { opacity: 0.9; }
+      17.5%    { opacity: 0.8; }
+      19%, 100%{ opacity: 0; transform: translateY(134px); }
+    }
+
+    @keyframes riftPulse {
+      0%, 17.5% { opacity: 0; transform: scaleY(0.15); }
+      20.5%     { opacity: 1; transform: scaleY(1.04); }
+      24%       { opacity: 0.45; transform: scaleY(1); }
+      27%, 100% { opacity: 0; transform: scaleY(0.95); }
+    }
+
+    @keyframes auraPulse {
+      0%, 2%    { opacity: 0; }
+      10%       { opacity: 0.45; }
+      20%       { opacity: 1; }
+      55%       { opacity: 0.75; }
+      75%       { opacity: 1; }
+      92%       { opacity: 0.85; }
+      96%, 100% { opacity: 0; }
+    }
+
+    @keyframes textReveal {
+      0%, 19.5% { opacity: 0; transform: translateY(8px) skewX(-6deg); }
+      21.5%     { opacity: 0.9; transform: translateX(4px) skewX(4deg); }
+      23%       { opacity: 0.6; transform: translateX(-3px) skewX(-2deg); }
+      25%, 57%  { opacity: 1; transform: none; }
+      58%       { opacity: 1; transform: translateX(-2.5px) skewX(-1deg); }
+      59%       { opacity: 1; transform: translateX(2.5px) skewX(1deg); }
+      60%, 92%  { opacity: 1; transform: none; }
+      95%, 100% { opacity: 0; transform: none; }
+    }
+
+    @keyframes titleGhostCyan {
+      0%, 19.5% { opacity: 0; transform: translate(-8px, 0); }
+      21.5%     { opacity: 0.75; transform: translate(-5px, 0); }
+      24%       { opacity: 0.3; transform: translate(-2px, 0); }
+      25.5%, 57%{ opacity: 0; transform: none; }
+      58%       { opacity: 0.65; transform: translate(-4px, 0); }
+      59.5%, 100%{ opacity: 0; transform: none; }
+    }
+
+    @keyframes titleGhostMagenta {
+      0%, 19.5% { opacity: 0; transform: translate(8px, 0); }
+      22%       { opacity: 0.75; transform: translate(5px, 0); }
+      24.5%     { opacity: 0.3; transform: translate(2px, 0); }
+      25.5%, 57%{ opacity: 0; transform: none; }
+      58.5%     { opacity: 0.65; transform: translate(4px, 0); }
+      59.5%, 100%{ opacity: 0; transform: none; }
+    }
+
+    @keyframes subFade {
+      0%, 23%   { opacity: 0; }
+      27%, 92%  { opacity: 0.75; }
+      95%, 100% { opacity: 0; }
+    }
+
+    .left-main    { animation: leftMain 10s linear infinite; transform-box: fill-box; transform-origin: center; }
+    .left-cyan    { animation: leftGhostCyan 10s linear infinite; transform-box: fill-box; transform-origin: center; }
+    .left-magenta { animation: leftGhostMagenta 10s linear infinite; transform-box: fill-box; transform-origin: center; }
+
+    .right-main    { animation: rightMain 10s linear infinite; transform-box: fill-box; transform-origin: center; }
+    .right-cyan    { animation: rightGhostCyan 10s linear infinite; transform-box: fill-box; transform-origin: center; }
+    .right-magenta { animation: rightGhostMagenta 10s linear infinite; transform-box: fill-box; transform-origin: center; }
+
+    .scan-line  { animation: scanSweep 10s linear infinite; }
+    .rift-line  { animation: riftPulse 10s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    .aura       { animation: auraPulse 10s ease-in-out infinite; }
+    .text-main  { animation: textReveal 10s linear infinite; transform-box: fill-box; transform-origin: center; }
+    .title-cyan { animation: titleGhostCyan 10s linear infinite; }
+    .title-mag  { animation: titleGhostMagenta 10s linear infinite; }
+    .sub-link   { animation: subFade 10s ease-in-out infinite; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .left-main, .right-main, .text-main, .aura { animation: none !important; opacity: 1 !important; transform: none !important; }
+      .sub-link { animation: none !important; opacity: 0.75 !important; }
+      .left-cyan, .left-magenta, .right-cyan, .right-magenta, .scan-line, .rift-line, .title-cyan, .title-mag {
+        animation: none !important;
+        opacity: 0 !important;
+      }
+    }
+  </style>
+
+  <!-- Card background + portfolio dot grid -->
+  <rect x="1" y="1" width="838" height="254" rx="10" fill="#ffffff" stroke="#9461f7" stroke-opacity="0.34" stroke-width="1.2" />
+  <rect x="2" y="2" width="836" height="252" rx="9" fill="url(#dotGrid)" />
+
+  <!-- Subtle outer HUD corner accents -->
+  <g stroke="#9461f7" stroke-opacity="0.45" stroke-width="1.5" fill="none">
+    <path d="M 16 28 V 16 H 28" />
+    <path d="M 812 16 H 824 V 28" />
+    <path d="M 16 228 V 240 H 28" />
+    <path d="M 812 240 H 824 V 228" />
+  </g>
+
+  <!-- Ambient cyber-violet glow behind the monoliths -->
+  <ellipse cx="420" cy="80" rx="110" ry="62" fill="url(#auraGrad)" class="aura" />
+
+  <!-- Inner monolith framing brackets -->
+  <g stroke="#9461f7" stroke-opacity="0.38" stroke-width="1.2" fill="none">
+    <path d="M 352 28 V 18 H 362" />
+    <path d="M 478 18 H 488 V 28" />
+    <path d="M 352 130 V 140 H 362" />
+    <path d="M 478 140 H 488 V 130" />
+  </g>
+
+  <!-- Twin Monolith Emblem (exact geometry & colors from oval-lab.png) -->
+  <g transform="translate(362.8, 22) scale(0.52)">
+    <!-- Monolith 1: Left Lavender Block (#dcd1fe) -->
+    <path d="M 100 10 L 15.5 131.6 Q 9.7 140 18.5 146.9 L 100 210 Z" fill="#00d4be" class="left-cyan" />
+    <path d="M 100 10 L 15.5 131.6 Q 9.7 140 18.5 146.9 L 100 210 Z" fill="#ff2d94" class="left-magenta" />
+    <path d="M 100 10 L 15.5 131.6 Q 9.7 140 18.5 146.9 L 100 210 Z" fill="#dcd1fe" filter="url(#glowLeft)" class="left-main" />
+
+    <!-- Monolith 2: Right Electric-Violet Block (#8863fb) -->
+    <path d="M 120 10 L 204.5 131.6 Q 210.3 140 201.5 146.9 L 120 210 Z" fill="#00d4be" class="right-cyan" />
+    <path d="M 120 10 L 204.5 131.6 Q 210.3 140 201.5 146.9 L 120 210 Z" fill="#ff2d94" class="right-magenta" />
+    <path d="M 120 10 L 204.5 131.6 Q 210.3 140 201.5 146.9 L 120 210 Z" fill="#8863fb" filter="url(#glowRight)" class="right-main" />
+
+    <!-- Center energy rift -->
+    <rect x="108.2" y="10" width="3.6" height="200" rx="1.8" fill="url(#riftGrad)" class="rift-line" />
+  </g>
+
+  <!-- Horizontal laser scanline sweeping during monolith boot -->
+  <rect x="352" y="0" width="136" height="2" rx="1" fill="url(#scanGrad)" class="scan-line" />
+
+  <!-- "// WELCOME TO" eyebrow -->
+  <text x="420" y="169" text-anchor="middle" class="mono text-main" font-size="11.5" font-weight="600" letter-spacing="4.2" fill="#555555">
+    <tspan fill="#9461f7">// </tspan>WELCOME TO
+  </text>
+
+  <!-- "OVAL STUDIO" title with RGB chromatic glitch ghosts -->
+  <text x="420" y="208" text-anchor="middle" class="mono title-cyan" font-size="31" font-weight="800" letter-spacing="7.5" fill="#00d4be">OVAL STUDIO</text>
+  <text x="420" y="208" text-anchor="middle" class="mono title-mag" font-size="31" font-weight="800" letter-spacing="7.5" fill="#ff2d94">OVAL STUDIO</text>
+  <text x="420" y="208" text-anchor="middle" class="mono text-main" font-size="31" font-weight="800" letter-spacing="7.5" fill="#9461f7" filter="url(#glowTitle)">OVAL STUDIO</text>
+
+  <!-- Subtle clickable destination hint -->
+  <text x="420" y="234" text-anchor="middle" class="mono sub-link" font-size="10.5" letter-spacing="1.6" fill="#777777">ovalele.in/studio ↗</text>
+</svg>
