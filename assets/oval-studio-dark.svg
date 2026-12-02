@@ -258,9 +258,9 @@
   <!-- Horizontal laser scanline sweeping during monolith boot -->
   <rect x="352" y="0" width="136" height="2" rx="1" fill="url(#scanGrad)" class="scan-line" />
 
-  <!-- "// WELCOME TO" eyebrow -->
+  <!-- "WELCOME TO" eyebrow -->
   <text x="420" y="169" text-anchor="middle" class="mono text-main" font-size="11.5" font-weight="600" letter-spacing="4.2" fill="#a0aab4">
-    <tspan fill="#00ffe5" fill-opacity="0.8">// </tspan>WELCOME TO
+    WELCOME TO
   </text>
 
   <!-- "OVAL STUDIO" title with RGB chromatic glitch ghosts -->
