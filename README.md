@@ -30,16 +30,12 @@
       <img alt="Oval Studio" src="./assets/oval-studio-dark.svg" width="160" />
     </picture>
   </a>
-</p>
-
-## Products
-
-<p align="center">
+  <br />
   <a href="https://getflowdeck.app">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/flow-product-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/flow-product-light.svg" />
-      <img alt="Flow: Subscription Deck — Offline-first iOS subscription tracker with a tactile stacked card deck." src="./assets/flow-product-dark.svg" width="640" />
+      <img alt="Flow: Subscription Deck — Offline subscription tracker for iOS &amp; Android." src="./assets/flow-product-dark.svg" width="324" />
     </picture>
   </a>
 </p>
