@@ -1,35 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 324 62" width="324" height="62" role="img" aria-label="Flow: Subscription Deck — Offline subscription tracker for iOS &amp; Android.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 284 38" width="284" height="38" role="img" aria-label="Flow: Subscription Deck">
   <title>Flow: Subscription Deck</title>
   <defs>
     <clipPath id="flowClipLight">
-      <rect x="14" y="11" width="22" height="22" rx="5.5" />
+      <rect x="4" y="5" width="26" height="26" rx="6.5" />
     </clipPath>
   </defs>
 
-  <!-- Compact card shell -->
-  <rect x="1" y="1" width="322" height="60" rx="10" fill="#ffffff" stroke="#e4e4e7" stroke-width="1.1" />
-
-  <!-- Small Flow crest with violet cel shadow -->
-  <rect x="15.6" y="12.6" width="22" height="22" rx="5.5" fill="#9461f7" />
+  <!-- Flow crest with violet cel shadow -->
+  <rect x="5.8" y="6.8" width="26" height="26" rx="6.5" fill="#9461f7" />
   <g clip-path="url(#flowClipLight)">
-    <rect x="14" y="11" width="22" height="22" rx="5.5" fill="#131122" />
-    <rect x="14" y="11" width="22" height="22" rx="5.5" fill="#9461f7" fill-opacity="0.14" />
-    <g transform="translate(14 11) scale(0.34375)">
+    <rect x="4" y="5" width="26" height="26" rx="6.5" fill="#131122" />
+    <rect x="4" y="5" width="26" height="26" rx="6.5" fill="#9461f7" fill-opacity="0.14" />
+    <g transform="translate(4 5) scale(0.40625)">
       <path d="M19 17.5C24 14 31 14 36.5 16.5C41 18.5 44.5 18 47.5 15.5V25C43.5 28.2 38.5 28.8 33.5 26.8C29 25 24 25.2 19 28V17.5Z" fill="#FF2A4B" />
       <rect x="19" y="30" width="9.5" height="20" rx="4.5" fill="#FAF8F4" />
       <rect x="19" y="31" width="23" height="8.5" rx="4.25" fill="#FAF8F4" />
       <circle cx="43.5" cy="45.5" r="4.5" fill="#FFEE1C" />
     </g>
   </g>
-  <rect x="14" y="11" width="22" height="22" rx="5.5" fill="none" stroke="#9461f7" stroke-opacity="0.45" stroke-width="1" />
+  <rect x="4" y="5" width="26" height="26" rx="6.5" fill="none" stroke="#9461f7" stroke-opacity="0.45" stroke-width="1" />
 
-  <!-- Title + external arrow -->
-  <text x="44" y="26.5" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700" fill="#111111">
-    <tspan text-decoration="underline">Flow: Subscription Deck</tspan><tspan fill="#9461f7"> ↗</tspan>
-  </text>
-
-  <!-- Compact 1-line description -->
-  <text x="14" y="48.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#555555">
-    Offline subscription tracker for iOS &amp; Android.
-  </text>
+  <!-- Clean title + external arrow (no underline, no card) -->
+  <text x="41" y="24" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15.5" font-weight="700" fill="#1f2328">Flow: Subscription Deck<tspan fill="#9461f7"> ↗</tspan></text>
 </svg>
