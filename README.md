@@ -35,7 +35,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/flow-product-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/flow-product-light.svg" />
-      <img alt="Flow: Subscription Deck — Offline subscription tracker for iOS &amp; Android." src="./assets/flow-product-dark.svg" width="324" />
+      <img alt="Flow: Subscription Deck" src="./assets/flow-product-dark.svg" width="284" />
     </picture>
   </a>
 </p>
